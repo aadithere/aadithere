@@ -1,4 +1,5 @@
 {
+  "username": "aadithere",
   "widgets": [
     {
       "widgetId": "header",
@@ -11529,7 +11530,7 @@
       "widgetId": "terminal-info",
       "name": "Terminal-info Widget",
       "position": {
-        "x": 296,
+        "x": 288,
         "y": 106
       },
       "size": {
@@ -11650,5 +11651,10 @@
     "themeMode": "dark",
     "templateStyle": "native"
   },
-  "templateId": "cyberpunk"
+  "templateId": "cyberpunk",
+  "profileSlug": "default",
+  "metadata": {
+    "revision": "rev_1795859370687_eqtwj",
+    "updatedAt": "2026-11-28T09:49:34.019Z"
+  }
 }

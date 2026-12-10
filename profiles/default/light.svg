@@ -200,13 +200,13 @@
       <rect class="" x="0" y="0" width="504" height="280" fill="#060606" stroke="transparent" stroke-width="1" rx="0" />
       
       <text x="12" y="20" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> aadithere@github </tspan><tspan fill="#3d444d">──────────────────────────────────────</tspan></text>
-<text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Uptime: </tspan><tspan fill="#484f58">.............................</tspan><tspan fill="#c9d1d9"> 10 months, 7 days</tspan></text>
-<text x="12" y="56" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Languages: </tspan><tspan fill="#484f58">...</tspan><tspan fill="#c9d1d9"> Dart, TypeScript, JavaScript, Python, S…</tspan></text>
+<text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Uptime: </tspan><tspan fill="#484f58">.............................</tspan><tspan fill="#c9d1d9"> 10 months, 9 days</tspan></text>
+<text x="12" y="56" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Languages: </tspan><tspan fill="#484f58">...</tspan><tspan fill="#c9d1d9"> Kotlin, Dart, TypeScript, JavaScript, H…</tspan></text>
 <text x="12" y="82" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> Contact </tspan><tspan fill="#3d444d">───────────────────────────────────────────────</tspan></text>
 <text x="12" y="100" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. GitHub: </tspan><tspan fill="#484f58">..........................</tspan><tspan fill="#c9d1d9"> github.com/aadithere</tspan></text>
 <text x="12" y="126" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> GitHub Stats </tspan><tspan fill="#3d444d">──────────────────────────────────────────</tspan></text>
-<text x="12" y="144" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Repos: </tspan><tspan fill="#484f58">................</tspan><tspan fill="#79c0ff"> 6</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Stars: </tspan><tspan fill="#484f58">................</tspan><tspan fill="#79c0ff"> 0</tspan></text>
-<text x="12" y="162" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Commits: </tspan><tspan fill="#484f58">.............</tspan><tspan fill="#79c0ff"> 32</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Followers: </tspan><tspan fill="#484f58">............</tspan><tspan fill="#79c0ff"> 0</tspan></text>
+<text x="12" y="144" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Repos: </tspan><tspan fill="#484f58">................</tspan><tspan fill="#79c0ff"> 7</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Stars: </tspan><tspan fill="#484f58">................</tspan><tspan fill="#79c0ff"> 0</tspan></text>
+<text x="12" y="162" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Commits: </tspan><tspan fill="#484f58">.............</tspan><tspan fill="#79c0ff"> 41</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Followers: </tspan><tspan fill="#484f58">............</tspan><tspan fill="#79c0ff"> 0</tspan></text>
   
     </g>
   
@@ -219,30 +219,30 @@
       
       
     <text x="24" y="32" font-family="'Inter Tight', sans-serif" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2">[ TOP LANGUAGES ]</text>
-    <rect x="24" y="52" width="162.66666666666666" height="8" fill="#f1e05a" rx="2" /><rect x="186.66666666666666" y="52" width="108.44444444444444" height="8" fill="#563d7c" rx="2" /><rect x="295.1111111111111" y="52" width="108.44444444444444" height="8" fill="#e34c26" rx="2" /><rect x="403.55555555555554" y="52" width="54.22222222222222" height="8" fill="#00B4AB" rx="2" /><rect x="457.77777777777777" y="52" width="54.22222222222222" height="8" fill="#3178c6" rx="2" />
+    <rect x="24" y="52" width="139.42857142857142" height="8" fill="#f1e05a" rx="2" /><rect x="163.42857142857142" y="52" width="116.19047619047619" height="8" fill="#e34c26" rx="2" /><rect x="279.6190476190476" y="52" width="92.95238095238095" height="8" fill="#563d7c" rx="2" /><rect x="372.57142857142856" y="52" width="69.71428571428571" height="8" fill="#A97BFF" rx="2" /><rect x="442.2857142857143" y="52" width="69.71428571428571" height="8" fill="#3178c6" rx="2" />
       <g transform="translate(24, 80)">
         <circle cx="6" cy="-4" r="4" fill="#f1e05a" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">JavaScript <tspan fill="#7a7a7a">33%</tspan></text>
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">JavaScript <tspan fill="#7a7a7a">29%</tspan></text>
       </g>
     
       <g transform="translate(268, 80)">
-        <circle cx="6" cy="-4" r="4" fill="#563d7c" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">CSS <tspan fill="#7a7a7a">22%</tspan></text>
+        <circle cx="6" cy="-4" r="4" fill="#e34c26" />
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">HTML <tspan fill="#7a7a7a">24%</tspan></text>
       </g>
     
       <g transform="translate(24, 104)">
-        <circle cx="6" cy="-4" r="4" fill="#e34c26" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">HTML <tspan fill="#7a7a7a">22%</tspan></text>
+        <circle cx="6" cy="-4" r="4" fill="#563d7c" />
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">CSS <tspan fill="#7a7a7a">19%</tspan></text>
       </g>
     
       <g transform="translate(268, 104)">
-        <circle cx="6" cy="-4" r="4" fill="#00B4AB" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">Dart <tspan fill="#7a7a7a">11%</tspan></text>
+        <circle cx="6" cy="-4" r="4" fill="#A97BFF" />
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">Kotlin <tspan fill="#7a7a7a">14%</tspan></text>
       </g>
     
       <g transform="translate(24, 128)">
         <circle cx="6" cy="-4" r="4" fill="#3178c6" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">TypeScript <tspan fill="#7a7a7a">11%</tspan></text>
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">TypeScript <tspan fill="#7a7a7a">14%</tspan></text>
       </g>
     
   
@@ -276,17 +276,17 @@
       <g transform="translate(24, 50)">
         <rect x="0" y="0" width="752" height="68" fill="#1e1e1e" rx="4" />
         <rect x="0" y="0" width="3" height="68" fill="#ff4a4a" rx="1" />
-        <text x="12" y="20" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="500" fill="#ff4a4a">esp-dock</text><text x="12" y="38" font-family="'Inter Tight', sans-serif" font-size="10" fill="#7a7a7a">Offline-first ESP32-C3 desk companion: Flutter Android app over USB …</text><text x="12" y="56" font-family="'Inter Tight', sans-serif" font-size="10" fill="#ff4a4a">Dart  ★ 0</text>
+        <text x="12" y="20" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="500" fill="#ff4a4a">proflane</text><text x="12" y="38" font-family="'Inter Tight', sans-serif" font-size="10" fill="#7a7a7a">Used-car inspection app: Jetpack Compose Android client + Bun/SQLite…</text><text x="12" y="56" font-family="'Inter Tight', sans-serif" font-size="10" fill="#ff4a4a">Kotlin  ★ 0</text>
       </g>
       <g transform="translate(24, 126)">
         <rect x="0" y="0" width="752" height="68" fill="#1e1e1e" rx="4" />
         <rect x="0" y="0" width="3" height="68" fill="#ff4a4a" rx="1" />
-        <text x="12" y="20" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="500" fill="#ff4a4a">openbrands</text><text x="12" y="38" font-family="'Inter Tight', sans-serif" font-size="10" fill="#7a7a7a">Local-first AI operating system for freelance businesses and brands …</text><text x="12" y="56" font-family="'Inter Tight', sans-serif" font-size="10" fill="#ff4a4a">TypeScript  ★ 0</text>
+        <text x="12" y="20" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="500" fill="#ff4a4a">esp-dock</text><text x="12" y="38" font-family="'Inter Tight', sans-serif" font-size="10" fill="#7a7a7a">Offline-first ESP32-C3 desk companion: Flutter Android app over USB …</text><text x="12" y="56" font-family="'Inter Tight', sans-serif" font-size="10" fill="#ff4a4a">Dart  ★ 0</text>
       </g>
       <g transform="translate(24, 202)">
         <rect x="0" y="0" width="752" height="68" fill="#1e1e1e" rx="4" />
         <rect x="0" y="0" width="3" height="68" fill="#ff4a4a" rx="1" />
-        <text x="12" y="20" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="500" fill="#ff4a4a">lyrci</text><text x="12" y="38" font-family="'Inter Tight', sans-serif" font-size="10" fill="#7a7a7a">Verci-style lyric window that reads what Spotify and Apple Music are…</text><text x="12" y="56" font-family="'Inter Tight', sans-serif" font-size="10" fill="#ff4a4a">JavaScript  ★ 0</text>
+        <text x="12" y="20" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="500" fill="#ff4a4a">openbrands</text><text x="12" y="38" font-family="'Inter Tight', sans-serif" font-size="10" fill="#7a7a7a">Local-first AI operating system for freelance businesses and brands …</text><text x="12" y="56" font-family="'Inter Tight', sans-serif" font-size="10" fill="#ff4a4a">TypeScript  ★ 0</text>
       </g>
   
   
